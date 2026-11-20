@@ -9,3 +9,11 @@
 *.asc
 *.gif
 *.mp4
+# jsasaki 2026-11-20: download scratch, partial/bad day files, build residue, job logs
+scratch/
+*.part
+*.bad
+__pycache__/
+*.egg-info/
+jobs/*.out
+logs/

@@ -1,0 +1,4 @@
+# netCDF-C client settings for the HYCOM downloads (NCRCENV_RC in download.sh / smoke.sh):
+# a stalled OPeNDAP request ends after HTTP.TIMEOUT seconds and is retried by xhycom.download
+HTTP.TIMEOUT=1800
+HTTP.CONNECTTIMEOUT=120

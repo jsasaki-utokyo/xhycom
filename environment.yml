@@ -1,0 +1,18 @@
+# Conda environment for xhycom (conda-forge only; the package itself by `pip install -e .`).
+# Create: mamba env create -f environment.yml && conda activate xhycom && pip install -e . --no-deps
+name: xhycom
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - dask
+  - pytest
+  - pip
+  - setuptools
+  # plotting helpers of xhycom.utils (legacy, not needed for download / JST assembly)
+  - matplotlib
+  - cartopy

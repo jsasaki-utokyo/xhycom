@@ -1,0 +1,156 @@
+{
+  "description": "Known HYCOM data gaps and issues. Based on official HYCOM FAQ pages and empirical observations.",
+  "last_updated": "2025-08-03",
+  "sources": [
+    "https://www.hycom.org/faqs/477-did-you-know-there-are-missing-days-in-the-gofs-31-global-analysis",
+    "https://www.hycom.org/faqs/471-did-you-know-there-are-missing-days-in-the-gofs-3pt1-global-reanalysis"
+  ],
+  "gofs_31_analysis": {
+    "2019": {
+      "partial_days": {
+        "description": "Days with fewer than 8 time steps (3-hourly) based on empirical data",
+        "dates": {
+          "2019-01-17": {"time_steps": 7, "file_size_mb": 1.5},
+          "2019-01-18": {"time_steps": 6, "file_size_mb": 1.3},
+          "2019-01-31": {"time_steps": 7, "file_size_mb": 1.5},
+          "2019-02-07": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-02-08": {"time_steps": 3, "file_size_mb": 0.65},
+          "2019-02-26": {"time_steps": 7, "file_size_mb": 1.5},
+          "2019-04-02": {"time_steps": 6, "file_size_mb": 1.3},
+          "2019-04-06": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-04-10": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-04-11": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-04-15": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-04-16": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-05-05": {"time_steps": 7, "file_size_mb": 1.5},
+          "2019-05-10": {"time_steps": 6, "file_size_mb": 1.3},
+          "2019-06-16": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-06-17": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-10-01": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-10-02": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-12-23": {"time_steps": 4, "file_size_mb": 0.855},
+          "2019-12-24": {"time_steps": 4, "file_size_mb": 0.855}
+        }
+      }
+    },
+    "2020": {
+      "missing_days": ["2020-02-13", "2020-03-03", "2020-03-04", "2020-10-26"],
+      "partial_days": {
+        "2020-10-24": {
+          "missing_time_steps": ["t015", "t016", "t017", "t018", "t019", "t020", "t021"],
+          "missing_variables": ["ssh", "ts3z", "uv3z"]
+        }
+      },
+      "substituted_days": {
+        "2020-02-13": "Data substituted with t024~t045 from 2020-02-12",
+        "2020-03-03": "Data substituted with t024~t045 from 2020-03-02",
+        "2020-03-04": "Data substituted with t048~t069 from 2020-03-02",
+        "2020-10-26": "Data substituted with t024~t045 from 2020-10-25"
+      }
+    },
+    "2021": {
+      "ice_data_issues": {
+        "2021-12-17": "Ice data substituted with t024~t045 from 2021-12-16",
+        "2021-12-18": "Ice data substituted with t047~t069 from 2021-12-16"
+      }
+    },
+    "2022": {
+      "substituted_days": {
+        "2022-02-18": "Data substituted with t024~t045 from 2022-02-17",
+        "2022-03-08": "Data substituted with t024~t045 from 2022-03-07",
+        "2022-03-13": "Data substituted with t024~t045 from 2022-03-12",
+        "2022-07-19": "Data substituted with t024~t045 from 2022-07-18",
+        "2022-07-25": "Data substituted with t024~t045 from 2022-07-24",
+        "2022-08-02": "Data substituted with t024~t045 from 2022-08-01",
+        "2022-10-09": "Data substituted with t024~t045 from 2022-10-08"
+      }
+    },
+    "2023": {
+      "status": "Missing data from 2023-01-01 12:00:00 UTC to present"
+    }
+  },
+  "gofs_31_reanalysis": {
+    "description": "GOFS 3.1 Global Reanalysis (1994-2015) has numerous missing dates",
+    "note": "Complete list not available in FAQ. Missing dates must be detected dynamically.",
+    "known_issues_summary": {
+      "1994-2015": "Each year contains multiple missing dates/hours. Gaps occur throughout each year.",
+      "validation_approach": "Accept any file with 1-8 time steps as potentially valid for reanalysis period"
+    }
+  },
+  "gofs_31_analysis_extended": {
+    "2014": {
+      "note": "Analysis starts July 1, 2014. January-June not available in Analysis (use Reanalysis)"
+    },
+    "2015": {
+      "note": "Full year available in both Analysis and Reanalysis. May have different missing dates."
+    },
+    "2016": {
+      "note": "Available in Analysis only (Reanalysis ends Dec 31, 2015)"
+    },
+    "2017": {
+      "note": "Full data coverage with many partial days (4-7 time steps instead of 8).",
+      "experiments": {
+        "Jan 1 - Feb 1": "expt_57.2",
+        "Feb 1 - Jun 1": "expt_92.8",
+        "Jun 1 - Oct 1": "expt_57.7",
+        "Oct 1 - Dec 31": "expt_92.9"
+      },
+      "partial_days": {
+        "description": "Days with fewer than 8 time steps",
+        "dates": {
+          "2017-02-01": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-05-01": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-05-02": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-06-01": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-10-01": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-10-18": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-10-19": {"time_steps": 0, "note": "No data"},
+          "2017-10-20": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-01": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-02": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-08": {"time_steps": 7, "file_size_mb": 1.5},
+          "2017-12-09": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-10": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-14": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-15": {"time_steps": 4, "file_size_mb": 0.83},
+          "2017-12-22": {"time_steps": 7, "file_size_mb": 1.5}
+        }
+      },
+      "missing_days": ["2017-10-19"],
+      "status": "partial_coverage"
+    },
+    "2018": {
+      "note": "Partial coverage with OPeNDAP access issues for March 18-20.",
+      "status": "partial_coverage",
+      "experiments": {
+        "Jan 1 - Mar 17": "expt_92.9",
+        "Mar 18 - Mar 20": "expt_92.9 (OPeNDAP range errors)",
+        "Mar 21 - Mar 31": "No data available",
+        "Apr 1 - Dec 31": "expt_93.0"
+      },
+      "missing_days": ["2018-03-18", "2018-03-19", "2018-03-20"],
+      "partial_days": {
+        "dates": {
+          "2018-03-16": {"time_steps": 4, "file_size_mb": 0.83},
+          "2018-03-17": {"time_steps": 4, "file_size_mb": 0.83}
+        }
+      },
+      "details": {
+        "FAQ_note": "HYCOM FAQ #477 states 'no known missing data' from Dec 4, 2018",
+        "reality": "March 18-20 have OPeNDAP access errors despite data existing in expt_92.9",
+        "overlap": "expt_93.0 starts Jan 1 but reliable access begins Apr 1"
+      }
+    },
+    "2024": {
+      "note": "Available through September 2024. Transitions to ESPC-D-V02 after that."
+    }
+  },
+  "grid_changes": {
+    "2020-02-19": {
+      "description": "Grid changed from GOFS 3.1 (1/12°) to GLBy0.08",
+      "old_resolution": "1/12° (~0.083°)",
+      "new_resolution": "0.08°",
+      "impact": "File sizes approximately doubled from ~1.7MB to ~3.2MB per daily file"
+    }
+  }
+}
